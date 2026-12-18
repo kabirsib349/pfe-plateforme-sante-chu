@@ -2,7 +2,7 @@
 
 [![SonarCloud](https://sonarcloud.io/images/project_badges/sonarcloud-white.svg)](https://sonarcloud.io/summary/new_code?id=kabirsib349_pfe-plateforme-sante-chu)
 
-## Description du Projet
+## Description du projet
 Ce projet de fin d'étude (PFE) a pour objectif de développer une plateforme web sécurisée, intuitive et conforme au RGPD. Elle permet aux chercheurs et aux médecins hospitaliers de collaborer efficacement pour la création de formulaires d'étude, la collecte de données médicales auprès des patients et l'exportation standardisée de ces données pour la recherche.
 
 La plateforme vise à remplacer les processus manuels ou non sécurisés par une solution centralisée assurant l'intégrité et la confidentialité des données de santé.
@@ -107,7 +107,7 @@ Le backend est situé dans le répertoire `backend`.
     ```
     L'API Backend sera accessible sur `http://localhost:8080`.
 
-4.  Inserer manuellement les roles "chercheur" et "medecin" dans la table role. 
+4.  Insérez manuellement les rôles « chercheur » et « medecin » dans la table `role` avant la première utilisation.
 
 ### 2. Configuration du Frontend
 
@@ -125,7 +125,7 @@ Le frontend est situé dans le répertoire `frontend`.
     yarn install
     ```
 
-3.  Lancez le serveur de développement :
+3.  Lancez le frontend en local :
     ```bash
     npm run dev
     ```
@@ -154,5 +154,3 @@ Le projet suit une architecture classique en couches :
 *   **Product Owner** : Hélène PETNKEU
 *   **Quality Manager** : KABIR SALEH Ibrahim
 *   **Test Manager** : YIMGA Samuelle
-
-
